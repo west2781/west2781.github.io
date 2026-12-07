@@ -46,12 +46,13 @@
 
             <!-- OTA -->
             <div class="card card--accent">
-                <h5 class="mb-1">Oklahoma Turnpike Authority — Workflow & Data Engineering</h5>
+                <h5 class="mb-1">Oklahoma Turnpike Authority — Faster Reporting & Revenue Data Quality</h5>
                 <p class="text-muted mb-2">Enterprise SQL • Workflow automation • Data integrity</p>
                 <p class="mb-3">
-                    Developed and optimized SQL-based workflows within a large-scale operational database environment.
-                    Designed validation logic, investigated workflow state transitions, and built stored procedures
-                    to ensure data accuracy across cross-database systems supporting revenue and transaction processing.
+                    Reworked 3 reporting stored procedures to run up to ~83% faster (6 minutes to about 1),
+                    built the 2025 Cost Study dataset covering about 12M invoices and $100M+ in payments,
+                    and traced a Revenue Assurance dashboard showing about 2x the true count to duplicate records,
+                    getting the fix approved and into production. Tables run to 100M+ rows in SQL Server and BigQuery.
                 </p>
 
                 <div class="d-flex flex-wrap gap-2">
@@ -59,7 +60,7 @@
                     <span class="badge text-bg-light">Stored Procedures</span>
                     <span class="badge text-bg-light">Workflow Automation</span>
                     <span class="badge text-bg-light">Data Validation</span>
-                    <span class="badge text-bg-light">Cross-Database Queries</span>
+                    <span class="badge text-bg-light">Google BigQuery</span>
                 </div>
             </div>
 
@@ -68,14 +69,15 @@
                 <h5 class="mb-1">Devon Energy — AI-Driven PDF to Structured Data Automation</h5>
                 <p class="text-muted mb-2">AI extraction • ETL automation • Enterprise reporting</p>
                 <p class="mb-3">
-                    Designed and implemented an AI-assisted data extraction pipeline that transformed
-                    100+ page PDF financial documents into structured datasets. Reduced manual processing time
-                    from hours to seconds and integrated results into enterprise SQL reporting workflows.
+                    Built Python (pandas, pdfplumber) scripts that extract well-level data from county property tax
+                    notices for about 20 counties, cutting a 230-well county from about 2 hours by hand to minutes.
+                    Then piloted an AI agent (Azure AI, Claude, Microsoft Copilot) that pulled notices from email,
+                    extracted the data, loaded it into SQL Server and notified the team.
                 </p>
 
                 <div class="d-flex flex-wrap gap-2">
                     <span class="badge text-bg-light">Python</span>
-                    <span class="badge text-bg-light">AI Data Extraction</span>
+                    <span class="badge text-bg-light">AI Automation</span>
                     <span class="badge text-bg-light">SQL</span>
                     <span class="badge text-bg-light">Alteryx</span>
                     <span class="badge text-bg-light">ETL</span>
@@ -84,12 +86,13 @@
 
             <!-- Chickasaw -->
             <div class="card card--accent">
-                <h5 class="mb-1">Chickasaw Nation Casino — Business Intelligence & Analytics</h5>
-                <p class="text-muted mb-2">Multi-million row datasets • KPI development • BI dashboards</p>
+                <h5 class="mb-1">Casino Patron Retention Analysis — Chickasaw Nation Partnership</h5>
+                <p class="text-muted mb-2">Billions of transactions • Patron segmentation • BI dashboards</p>
                 <p class="mb-3">
-                    Analyzed large transactional datasets to develop executive-facing dashboards.
-                    Built Power BI and Tableau visualizations incorporating DAX measures to monitor
-                    revenue trends, performance metrics, and operational KPIs.
+                    Semester-long project with the operator's data team on 5 years of simulated slot data built from
+                    real metrics (billions of spins, millions of patrons, 20+ casinos). Segmented patrons by age against
+                    dollars played, spins and free play, designed a plan to retain loyal patrons, built DAX and SQL
+                    dashboards, and presented to a panel of about 10 professionals.
                 </p>
 
                 <div class="d-flex flex-wrap gap-2">
@@ -97,7 +100,7 @@
                     <span class="badge text-bg-light">Tableau</span>
                     <span class="badge text-bg-light">DAX</span>
                     <span class="badge text-bg-light">SQL</span>
-                    <span class="badge text-bg-light">Data Modeling</span>
+                    <span class="badge text-bg-light">Python</span>
                 </div>
             </div>
 
@@ -111,36 +114,37 @@
         <div class="card-container">
 
             <div class="card card--accent">
-                <h5 class="mb-1">NBA Regression & Clustering Analysis</h5>
-                <p class="text-muted mb-2">Predictive modeling • Efficiency analysis</p>
+                <h5 class="mb-1">NBA Playoff Prediction Model</h5>
+                <p class="text-muted mb-2">Linear regression • 8 seasons • Sports analytics</p>
                 <p class="mb-3">
-                    Built regression and clustering models to analyze historical NBA performance data.
-                    Identified efficiency patterns and performance drivers associated with team success.
+                    Linear regression on 8 seasons of NBA team data that correctly predicted
+                    10 of 16 playoff teams and the eventual champion.
                 </p>
 
                 <div class="d-flex flex-wrap gap-2">
                     <span class="badge text-bg-light">Python</span>
+                    <span class="badge text-bg-light">R</span>
                     <span class="badge text-bg-light">Regression</span>
-                    <span class="badge text-bg-light">Clustering</span>
-                    <span class="badge text-bg-light">Data Visualization</span>
+                    <span class="badge text-bg-light">Tableau</span>
                 </div>
             </div>
 
             <div class="card card--accent">
-                <h5 class="mb-1">Cardiovascular Disease Predictive Analytics</h5>
-                <p class="text-muted mb-2">25,000+ records • Predictive insights</p>
+                <h5 class="mb-1">OU Football Fan Sentiment Analysis</h5>
+                <p class="text-muted mb-2">NLP • Reddit data • Sports analytics</p>
                 <p class="mb-3">
-                    Analyzed 25,000+ patient records to identify predictive indicators for cardiovascular risk.
-                    Performed data cleaning, statistical modeling, and visualization in R.
+                    Collected Reddit posts with PRAW and scored fan sentiment across an OU football season,
+                    comparing it by game, by point in the game and by outcome.
                 </p>
 
                 <div class="d-flex flex-wrap gap-2">
-                    <span class="badge text-bg-light">R</span>
-                    <span class="badge text-bg-light">Statistical Modeling</span>
-                    <span class="badge text-bg-light">Data Cleaning</span>
-                    <span class="badge text-bg-light">Visualization</span>
+                    <span class="badge text-bg-light">Python</span>
+                    <span class="badge text-bg-light">PRAW</span>
+                    <span class="badge text-bg-light">NLP</span>
+                    <span class="badge text-bg-light">Sentiment Analysis</span>
                 </div>
             </div>
+
 
         </div>
     </section>
