@@ -54,15 +54,20 @@
                 <p class="text-muted mt-2 mb-2">Enterprise SQL • Workflow automation • Data integrity • Operational reporting</p>
 
                 <ul class="mb-3">
-                    <li>Analyze large-scale operational datasets in SQL Server to identify data inconsistencies, validate business rules, and improve reporting reliability.</li>
-                    <li>Support workflow troubleshooting by investigating state transitions and verifying downstream impacts (without exposing sensitive system details).</li>
-                    <li>Build and maintain reporting datasets used for recurring operational and executive insights, improving consistency and reducing manual rework.</li>
-                    <li>Collaborate with cross-functional stakeholders to clarify requirements, implement data checks, and streamline reporting workflows.</li>
+                    <li>Write T-SQL in SQL Server (SSMS) and Google BigQuery against tables of tens of millions of rows (largest 100M+) supporting toll billing, payments and customer accounts; work is ticketed and deployed through Azure DevOps.</li>
+                    <li>Optimized 3 reporting stored procedures: 6 min to about 1 min (~83% faster), 17–20 min to 8–10 min (~50%), and 30 min to 18–20 min (~35–40%).</li>
+                    <li>Built the query and dataset for the 2025 Cost Study: about 12M invoices and $100M+ in payments by escalation level, used for auditing and leadership reporting.</li>
+                    <li>Diagnosed a Revenue Assurance dashboard reporting about 2x the true daily count (duplicate vendor response records), agreed the fix with engineering and shipped it to production.</li>
+                    <li>Built the PlatePay-to-PikePass conversion report from scratch, identifying frequent plate-billed drivers with no PikePass account so customer service can convert them.</li>
+                    <li>Built 3 automated data-quality procedures that check partner file deliveries, ETL touchpoints and data accuracy.</li>
+                    <li>Write the SQL data layer behind dashboards in Power BI, Looker Studio and SSRS.</li>
                 </ul>
 
                 <div class="d-flex flex-wrap gap-2">
                     <span class="badge text-bg-light">SQL Server</span>
-                    <span class="badge text-bg-light">SSMS</span>
+                    <span class="badge text-bg-light">Google BigQuery</span>
+                    <span class="badge text-bg-light">Stored Procedures</span>
+                    <span class="badge text-bg-light">Azure DevOps</span>
                     <span class="badge text-bg-light">Data Validation</span>
                     <span class="badge text-bg-light">Workflow Automation</span>
                     <span class="badge text-bg-light">Reporting</span>
@@ -79,9 +84,9 @@
                 <p class="text-muted mt-2 mb-2">Instruction • SQL fundamentals • BI support • Communication</p>
 
                 <ul class="mb-3">
-                    <li>Provide instructional support for Data Management for Business Intelligence, helping students learn SQL querying, data cleaning, and BI reporting concepts.</li>
-                    <li>Coach students on transforming raw data into structured outputs, emphasizing clear logic, accuracy, and reproducible results.</li>
-                    <li>Support course delivery through technical troubleshooting and student guidance for SQL/Excel-based assignments and reporting workflows.</li>
+                    <li>Supported about 100 students in a section of the graduate course Data Management for Business Intelligence (SQL, ETL design, data modeling, Excel, Tableau, Power BI).</li>
+                    <li>Graded assignments, held office hours and review sessions, and helped students debug their SQL and Power BI work.</li>
+                    <li>Proctored exams and helped students resolve exam software issues.</li>
                 </ul>
 
                 <div class="d-flex flex-wrap gap-2">
@@ -103,11 +108,12 @@
                 <p class="text-muted mt-2 mb-2">Automation • AI-assisted extraction • SQL ownership • BI reporting</p>
 
                 <ul class="mb-3">
-                    <li>Built AI-assisted workflows to extract data from long-form PDFs and convert outputs into structured datasets, significantly reducing manual processing time.</li>
-                    <li>Supported SQL Server data operations for the tax environment (imports/exports, job monitoring, troubleshooting) with a strong focus on data integrity and reliability.</li>
-                    <li>Developed Python scripts for extraction, transformation, and analysis tasks, including automation to support recurring reporting needs.</li>
-                    <li>Designed and updated Power BI dashboards for quarterly and annual reporting, improving visibility into key tax reporting metrics.</li>
-                    <li>Created supporting automation (PowerShell) and documented workflows to improve maintainability and team handoff.</li>
+                    <li>Built Python (pandas, pdfplumber) scripts that extract well-level data from county Notice of Appraised Value PDFs for about 20 counties; a 230-well county went from about 2 hours by hand to minutes, and the tax team adopted the scripts.</li>
+                    <li>Piloted an AI agent (Azure AI, Claude, Microsoft Copilot) that pulled notices from email, extracted the data, loaded it into SQL Server and notified the team; trained the team to test, fix and review it before handoff.</li>
+                    <li>Wrote SQL validation that checked every row for format errors, fixed them, and monitored and troubleshot scheduled SQL Server jobs.</li>
+                    <li>Completed, tested and maintained an Alteryx workflow that generates branded outgoing tax documents from database values.</li>
+                    <li>Automated folder organization and file naming with PowerShell, replacing yearly manual naming of thousands of documents.</li>
+                    <li>Maintained Power BI dashboards for quarterly and annual tax reporting used by tax and accounting leadership and auditors.</li>
                 </ul>
 
                 <div class="d-flex flex-wrap gap-2">
